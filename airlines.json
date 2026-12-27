@@ -1,0 +1,452 @@
+[
+{
+"Code": "BA",
+"Name": "British Airways",
+"Region": "Europe"
+},
+{
+"Code": "AF",
+"Name": "Air France",
+"Region": "Europe"
+},
+{
+"Code": "KL",
+"Name": "KLM",
+"Region": "Europe"
+},
+{
+"Code": "LH",
+"Name": "Lufthansa",
+"Region": "Europe"
+},
+{
+"Code": "LX",
+"Name": "SWISS",
+"Region": "Europe"
+},
+{
+"Code": "OS",
+"Name": "Austrian Airlines",
+"Region": "Europe"
+},
+{
+"Code": "SN",
+"Name": "Brussels Airlines",
+"Region": "Europe"
+},
+{
+"Code": "IB",
+"Name": "Iberia",
+"Region": "Europe"
+},
+{
+"Code": "TP",
+"Name": "TAP Air Portugal",
+"Region": "Europe"
+},
+{
+"Code": "AZ",
+"Name": "ITA Airways",
+"Region": "Europe"
+},
+{
+"Code": "SK",
+"Name": "SAS",
+"Region": "Europe"
+},
+{
+"Code": "AY",
+"Name": "Finnair",
+"Region": "Europe"
+},
+{
+"Code": "FI",
+"Name": "Icelandair",
+"Region": "Europe"
+},
+{
+"Code": "LO",
+"Name": "LOT Polish Airlines",
+"Region": "Europe"
+},
+{
+"Code": "EI",
+"Name": "Aer Lingus",
+"Region": "Europe"
+},
+{
+"Code": "VS",
+"Name": "Virgin Atlantic",
+"Region": "Europe"
+},
+{
+"Code": "FR",
+"Name": "Ryanair",
+"Region": "Europe"
+},
+{
+"Code": "U2",
+"Name": "easyJet",
+"Region": "Europe"
+},
+{
+"Code": "W6",
+"Name": "Wizz Air",
+"Region": "Europe"
+},
+{
+"Code": "VY",
+"Name": "Vueling",
+"Region": "Europe"
+},
+{
+"Code": "A3",
+"Name": "Aegean Airlines",
+"Region": "Europe"
+},
+{
+"Code": "DY",
+"Name": "Norwegian",
+"Region": "Europe"
+},
+{
+"Code": "EW",
+"Name": "Eurowings",
+"Region": "Europe"
+},
+{
+"Code": "DE",
+"Name": "Condor",
+"Region": "Europe"
+},
+{
+"Code": "UX",
+"Name": "Air Europa",
+"Region": "Europe"
+},
+{
+"Code": "BT",
+"Name": "airBaltic",
+"Region": "Europe"
+},
+{
+"Code": "JU",
+"Name": "Air Serbia",
+"Region": "Europe"
+},
+{
+"Code": "TK",
+"Name": "Turkish Airlines",
+"Region": "Europe"
+},
+{
+"Code": "PC",
+"Name": "Pegasus Airlines",
+"Region": "Europe"
+},
+{
+"Code": "EK",
+"Name": "Emirates",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "QR",
+"Name": "Qatar Airways",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "EY",
+"Name": "Etihad Airways",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "SV",
+"Name": "Saudia",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "GF",
+"Name": "Gulf Air",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "WY",
+"Name": "Oman Air",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "RJ",
+"Name": "Royal Jordanian",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "ME",
+"Name": "Middle East Airlines",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "LY",
+"Name": "El Al",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "FZ",
+"Name": "flydubai",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "MS",
+"Name": "EgyptAir",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "AT",
+"Name": "Royal Air Maroc",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "ET",
+"Name": "Ethiopian Airlines",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "KQ",
+"Name": "Kenya Airways",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "SA",
+"Name": "South African Airways",
+"Region": "Middle East and Africa"
+},
+{
+"Code": "AA",
+"Name": "American Airlines",
+"Region": "Americas"
+},
+{
+"Code": "DL",
+"Name": "Delta Air Lines",
+"Region": "Americas"
+},
+{
+"Code": "UA",
+"Name": "United Airlines",
+"Region": "Americas"
+},
+{
+"Code": "AS",
+"Name": "Alaska Airlines",
+"Region": "Americas"
+},
+{
+"Code": "B6",
+"Name": "JetBlue",
+"Region": "Americas"
+},
+{
+"Code": "WN",
+"Name": "Southwest Airlines",
+"Region": "Americas"
+},
+{
+"Code": "HA",
+"Name": "Hawaiian Airlines",
+"Region": "Americas"
+},
+{
+"Code": "F9",
+"Name": "Frontier Airlines",
+"Region": "Americas"
+},
+{
+"Code": "AC",
+"Name": "Air Canada",
+"Region": "Americas"
+},
+{
+"Code": "WS",
+"Name": "WestJet",
+"Region": "Americas"
+},
+{
+"Code": "AM",
+"Name": "Aeromexico",
+"Region": "Americas"
+},
+{
+"Code": "AV",
+"Name": "Avianca",
+"Region": "Americas"
+},
+{
+"Code": "LA",
+"Name": "LATAM Airlines",
+"Region": "Americas"
+},
+{
+"Code": "CM",
+"Name": "Copa Airlines",
+"Region": "Americas"
+},
+{
+"Code": "AR",
+"Name": "Aerolineas Argentinas",
+"Region": "Americas"
+},
+{
+"Code": "G3",
+"Name": "GOL",
+"Region": "Americas"
+},
+{
+"Code": "AD",
+"Name": "Azul",
+"Region": "Americas"
+},
+{
+"Code": "SQ",
+"Name": "Singapore Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "CX",
+"Name": "Cathay Pacific",
+"Region": "Asia Pacific"
+},
+{
+"Code": "JL",
+"Name": "Japan Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "NH",
+"Name": "ANA All Nippon Airways",
+"Region": "Asia Pacific"
+},
+{
+"Code": "KE",
+"Name": "Korean Air",
+"Region": "Asia Pacific"
+},
+{
+"Code": "OZ",
+"Name": "Asiana Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "CI",
+"Name": "China Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "BR",
+"Name": "EVA Air",
+"Region": "Asia Pacific"
+},
+{
+"Code": "CA",
+"Name": "Air China",
+"Region": "Asia Pacific"
+},
+{
+"Code": "MU",
+"Name": "China Eastern",
+"Region": "Asia Pacific"
+},
+{
+"Code": "CZ",
+"Name": "China Southern",
+"Region": "Asia Pacific"
+},
+{
+"Code": "HU",
+"Name": "Hainan Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "TG",
+"Name": "Thai Airways",
+"Region": "Asia Pacific"
+},
+{
+"Code": "VN",
+"Name": "Vietnam Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "VJ",
+"Name": "VietJet Air",
+"Region": "Asia Pacific"
+},
+{
+"Code": "MH",
+"Name": "Malaysia Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "AK",
+"Name": "AirAsia",
+"Region": "Asia Pacific"
+},
+{
+"Code": "GA",
+"Name": "Garuda Indonesia",
+"Region": "Asia Pacific"
+},
+{
+"Code": "PR",
+"Name": "Philippine Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "5J",
+"Name": "Cebu Pacific",
+"Region": "Asia Pacific"
+},
+{
+"Code": "AI",
+"Name": "Air India",
+"Region": "Asia Pacific"
+},
+{
+"Code": "6E",
+"Name": "IndiGo",
+"Region": "Asia Pacific"
+},
+{
+"Code": "UL",
+"Name": "SriLankan Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "PK",
+"Name": "Pakistan International Airlines",
+"Region": "Asia Pacific"
+},
+{
+"Code": "QF",
+"Name": "Qantas",
+"Region": "Asia Pacific"
+},
+{
+"Code": "VA",
+"Name": "Virgin Australia",
+"Region": "Asia Pacific"
+},
+{
+"Code": "JQ",
+"Name": "Jetstar",
+"Region": "Asia Pacific"
+},
+{
+"Code": "NZ",
+"Name": "Air New Zealand",
+"Region": "Asia Pacific"
+},
+{
+"Code": "FJ",
+"Name": "Fiji Airways",
+"Region": "Asia Pacific"
+}
+]
