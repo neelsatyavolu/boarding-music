@@ -1,4 +1,0 @@
-System.NullReferenceException: Object reference not set to an instance of an object.
-   at BoardingMusic.App.Refresh()
-   at BoardingMusic.App.Preview(String folder)
-   at BoardingMusic.App.Main(String[] args)

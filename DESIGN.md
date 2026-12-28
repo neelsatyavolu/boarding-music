@@ -11,3 +11,4 @@ Airport wayfinding signs: charcoal panels, white lettering, one signal yellow.
 - Shape: 4px corners on controls and plates. Panels run edge to edge and are split by lines, not boxed cards.
 - Controls at least 40px high, always with a visible yellow or white focus outline.
 - Motion: only fades of sound and progress. No decorative animation.
+- Boarding Music: the two sections are the page title (26, white when open). Pack cards share the tile's shape with a strip of up to four logos.

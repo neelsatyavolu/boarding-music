@@ -1,4 +1,5 @@
 dist/
-Music/
 shots/
-yt-dlp.exe
+release/
+*.txt
+.DS_Store

@@ -1,452 +1,94 @@
 [
-{
-"Code": "BA",
-"Name": "British Airways",
-"Region": "Europe"
-},
-{
-"Code": "AF",
-"Name": "Air France",
-"Region": "Europe"
-},
-{
-"Code": "KL",
-"Name": "KLM",
-"Region": "Europe"
-},
-{
-"Code": "LH",
-"Name": "Lufthansa",
-"Region": "Europe"
-},
-{
-"Code": "LX",
-"Name": "SWISS",
-"Region": "Europe"
-},
-{
-"Code": "OS",
-"Name": "Austrian Airlines",
-"Region": "Europe"
-},
-{
-"Code": "SN",
-"Name": "Brussels Airlines",
-"Region": "Europe"
-},
-{
-"Code": "IB",
-"Name": "Iberia",
-"Region": "Europe"
-},
-{
-"Code": "TP",
-"Name": "TAP Air Portugal",
-"Region": "Europe"
-},
-{
-"Code": "AZ",
-"Name": "ITA Airways",
-"Region": "Europe"
-},
-{
-"Code": "SK",
-"Name": "SAS",
-"Region": "Europe"
-},
-{
-"Code": "AY",
-"Name": "Finnair",
-"Region": "Europe"
-},
-{
-"Code": "FI",
-"Name": "Icelandair",
-"Region": "Europe"
-},
-{
-"Code": "LO",
-"Name": "LOT Polish Airlines",
-"Region": "Europe"
-},
-{
-"Code": "EI",
-"Name": "Aer Lingus",
-"Region": "Europe"
-},
-{
-"Code": "VS",
-"Name": "Virgin Atlantic",
-"Region": "Europe"
-},
-{
-"Code": "FR",
-"Name": "Ryanair",
-"Region": "Europe"
-},
-{
-"Code": "U2",
-"Name": "easyJet",
-"Region": "Europe"
-},
-{
-"Code": "W6",
-"Name": "Wizz Air",
-"Region": "Europe"
-},
-{
-"Code": "VY",
-"Name": "Vueling",
-"Region": "Europe"
-},
-{
-"Code": "A3",
-"Name": "Aegean Airlines",
-"Region": "Europe"
-},
-{
-"Code": "DY",
-"Name": "Norwegian",
-"Region": "Europe"
-},
-{
-"Code": "EW",
-"Name": "Eurowings",
-"Region": "Europe"
-},
-{
-"Code": "DE",
-"Name": "Condor",
-"Region": "Europe"
-},
-{
-"Code": "UX",
-"Name": "Air Europa",
-"Region": "Europe"
-},
-{
-"Code": "BT",
-"Name": "airBaltic",
-"Region": "Europe"
-},
-{
-"Code": "JU",
-"Name": "Air Serbia",
-"Region": "Europe"
-},
-{
-"Code": "TK",
-"Name": "Turkish Airlines",
-"Region": "Europe"
-},
-{
-"Code": "PC",
-"Name": "Pegasus Airlines",
-"Region": "Europe"
-},
-{
-"Code": "EK",
-"Name": "Emirates",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "QR",
-"Name": "Qatar Airways",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "EY",
-"Name": "Etihad Airways",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "SV",
-"Name": "Saudia",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "GF",
-"Name": "Gulf Air",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "WY",
-"Name": "Oman Air",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "RJ",
-"Name": "Royal Jordanian",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "ME",
-"Name": "Middle East Airlines",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "LY",
-"Name": "El Al",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "FZ",
-"Name": "flydubai",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "MS",
-"Name": "EgyptAir",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "AT",
-"Name": "Royal Air Maroc",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "ET",
-"Name": "Ethiopian Airlines",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "KQ",
-"Name": "Kenya Airways",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "SA",
-"Name": "South African Airways",
-"Region": "Middle East and Africa"
-},
-{
-"Code": "AA",
-"Name": "American Airlines",
-"Region": "Americas"
-},
-{
-"Code": "DL",
-"Name": "Delta Air Lines",
-"Region": "Americas"
-},
-{
-"Code": "UA",
-"Name": "United Airlines",
-"Region": "Americas"
-},
-{
-"Code": "AS",
-"Name": "Alaska Airlines",
-"Region": "Americas"
-},
-{
-"Code": "B6",
-"Name": "JetBlue",
-"Region": "Americas"
-},
-{
-"Code": "WN",
-"Name": "Southwest Airlines",
-"Region": "Americas"
-},
-{
-"Code": "HA",
-"Name": "Hawaiian Airlines",
-"Region": "Americas"
-},
-{
-"Code": "F9",
-"Name": "Frontier Airlines",
-"Region": "Americas"
-},
-{
-"Code": "AC",
-"Name": "Air Canada",
-"Region": "Americas"
-},
-{
-"Code": "WS",
-"Name": "WestJet",
-"Region": "Americas"
-},
-{
-"Code": "AM",
-"Name": "Aeromexico",
-"Region": "Americas"
-},
-{
-"Code": "AV",
-"Name": "Avianca",
-"Region": "Americas"
-},
-{
-"Code": "LA",
-"Name": "LATAM Airlines",
-"Region": "Americas"
-},
-{
-"Code": "CM",
-"Name": "Copa Airlines",
-"Region": "Americas"
-},
-{
-"Code": "AR",
-"Name": "Aerolineas Argentinas",
-"Region": "Americas"
-},
-{
-"Code": "G3",
-"Name": "GOL",
-"Region": "Americas"
-},
-{
-"Code": "AD",
-"Name": "Azul",
-"Region": "Americas"
-},
-{
-"Code": "SQ",
-"Name": "Singapore Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "CX",
-"Name": "Cathay Pacific",
-"Region": "Asia Pacific"
-},
-{
-"Code": "JL",
-"Name": "Japan Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "NH",
-"Name": "ANA All Nippon Airways",
-"Region": "Asia Pacific"
-},
-{
-"Code": "KE",
-"Name": "Korean Air",
-"Region": "Asia Pacific"
-},
-{
-"Code": "OZ",
-"Name": "Asiana Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "CI",
-"Name": "China Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "BR",
-"Name": "EVA Air",
-"Region": "Asia Pacific"
-},
-{
-"Code": "CA",
-"Name": "Air China",
-"Region": "Asia Pacific"
-},
-{
-"Code": "MU",
-"Name": "China Eastern",
-"Region": "Asia Pacific"
-},
-{
-"Code": "CZ",
-"Name": "China Southern",
-"Region": "Asia Pacific"
-},
-{
-"Code": "HU",
-"Name": "Hainan Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "TG",
-"Name": "Thai Airways",
-"Region": "Asia Pacific"
-},
-{
-"Code": "VN",
-"Name": "Vietnam Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "VJ",
-"Name": "VietJet Air",
-"Region": "Asia Pacific"
-},
-{
-"Code": "MH",
-"Name": "Malaysia Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "AK",
-"Name": "AirAsia",
-"Region": "Asia Pacific"
-},
-{
-"Code": "GA",
-"Name": "Garuda Indonesia",
-"Region": "Asia Pacific"
-},
-{
-"Code": "PR",
-"Name": "Philippine Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "5J",
-"Name": "Cebu Pacific",
-"Region": "Asia Pacific"
-},
-{
-"Code": "AI",
-"Name": "Air India",
-"Region": "Asia Pacific"
-},
-{
-"Code": "6E",
-"Name": "IndiGo",
-"Region": "Asia Pacific"
-},
-{
-"Code": "UL",
-"Name": "SriLankan Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "PK",
-"Name": "Pakistan International Airlines",
-"Region": "Asia Pacific"
-},
-{
-"Code": "QF",
-"Name": "Qantas",
-"Region": "Asia Pacific"
-},
-{
-"Code": "VA",
-"Name": "Virgin Australia",
-"Region": "Asia Pacific"
-},
-{
-"Code": "JQ",
-"Name": "Jetstar",
-"Region": "Asia Pacific"
-},
-{
-"Code": "NZ",
-"Name": "Air New Zealand",
-"Region": "Asia Pacific"
-},
-{
-"Code": "FJ",
-"Name": "Fiji Airways",
-"Region": "Asia Pacific"
-}
+ {"Code": "BA", "Name": "British Airways", "Region": "Europe", "Music": {"Id": "7UvEcfjJboE", "Title": "British Airways Boarding Song/Music/Tune"}, "Safety": {"Id": "ssVe0FaBhUU", "Title": "British Airways | Safety Video 2024 | May We Haveth One’s Attention"}},
+ {"Code": "AF", "Name": "Air France", "Region": "Europe", "Music": {"Id": "9ajLV_1iZmw", "Title": "Air France Boarding Music Video (Official)"}, "Safety": {"Id": "NhA0aL105Nw", "Title": "New safety instructions | Air France"}},
+ {"Code": "KL", "Name": "KLM", "Region": "Europe", "Music": {"Id": "mxWetewUwBI", "Title": "KLM Royal Dutch Airlines Boarding Music [Full]"}, "Safety": {"Id": "GjR7dIO9ru4", "Title": "KLM Flight Safety Video"}},
+ {"Code": "LH", "Name": "Lufthansa", "Region": "Europe", "Music": {"Id": "U2yLNk9vWjY", "Title": "Lufthansa Boarding Music 2025 No. 1 & 2 (German 5* Airline)"}, "Safety": {"Id": "GZS_Zh_t8EI", "Title": "Our new Safety Video | Lufthansa"}},
+ {"Code": "LX", "Name": "SWISS", "Region": "Europe", "Music": {"Id": "FvlhSHAkzoY", "Title": "Swiss Airlines Boarding Music: #swissairlines #staralliance #boeing #airbus #youtubevideo"}, "Safety": {"Id": "JBoIBzdYwqc", "Title": "SWISS Safety Video 2025 | SWISS"}},
+ {"Code": "OS", "Name": "Austrian Airlines", "Region": "Europe", "Music": {"Id": "tCiLHBk43d0", "Title": "Austrian Airlines Boarding Music"}, "Safety": {"Id": "5F2q3xRzNWY", "Title": "Sicher abheben: unser Safety Video | Austrian Airlines"}},
+ {"Code": "SN", "Name": "Brussels Airlines", "Region": "Europe", "Music": {"Id": "TsuwGSCu0RU", "Title": "Brussels Airlines Boarding Music"}, "Safety": {"Id": "wcDDxty3zdA", "Title": "Brussels Airlines Safety Video 2022"}},
+ {"Code": "IB", "Name": "Iberia", "Region": "Europe", "Safety": {"Id": "X3xcGNNiW-g", "Title": "Iberia A340-600 Safety Video (2017)"}},
+ {"Code": "TP", "Name": "TAP Air Portugal", "Region": "Europe", "Music": {"Id": "Jx6BsDRNi2M", "Title": "TAP Air Portugal Theme Song | Boarding Music (Todomundo - Blanko)"}, "Safety": {"Id": "z0zU8OgbBs0", "Title": "TAP Safety Video 2018"}},
+ {"Code": "AZ", "Name": "ITA Airways", "Region": "Europe", "Safety": {"Id": "HrPOuOxJXys", "Title": "ITA Airways | Istruzioni di sicurezza a bordo | Safety video"}},
+ {"Code": "SK", "Name": "SAS", "Region": "Europe", "Safety": {"Id": "NBTkYC1YLV4", "Title": "Safety video SAS airlines a350"}},
+ {"Code": "AY", "Name": "Finnair", "Region": "Europe", "Music": {"Id": "-hqL897DfYY", "Title": "Finnair New Boarding Music 2022"}, "Safety": {"Id": "W7xqSK-UzhU", "Title": "A350 Safety Demonstration Video"}},
+ {"Code": "FI", "Name": "Icelandair", "Region": "Europe", "Safety": {"Id": "6F99x4ngp6w", "Title": "Icelandair In-Flight Safety Video"}},
+ {"Code": "LO", "Name": "LOT Polish Airlines", "Region": "Europe", "Music": {"Id": "6N3KWLf2FtQ", "Title": "LOT Boarding Music 2023"}, "Safety": {"Id": "kX7a4h5ETWA", "Title": "New LOT Polish Airlines Safety Video"}},
+ {"Code": "EI", "Name": "Aer Lingus", "Region": "Europe", "Music": {"Id": "zicwMo7JA-A", "Title": "Aer Lingus Boarding Music Video (Official)"}, "Safety": {"Id": "5luFXg-4KCw", "Title": "Aer Lingus Safety Video"}},
+ {"Code": "VS", "Name": "Virgin Atlantic", "Region": "Europe", "Music": {"Id": "ul7mGh0eBY0", "Title": "Virgin Atlantic Boarding Music"}, "Safety": {"Id": "8XNxZh9_YN0", "Title": "Trip: The Virgin Atlantic Safety Film"}},
+ {"Code": "FR", "Name": "Ryanair", "Region": "Europe", "Music": {"Id": "9beK8ANBYoA", "Title": "Ryanair New Boarding Music 2025"}, "Safety": {"Id": "8XvmETQ2T84", "Title": "Ryanair Safety Demo 2026 Version | English | With subtitles!"}},
+ {"Code": "U2", "Name": "easyJet", "Region": "Europe", "Music": {"Id": "XfzkMl9Qw6A", "Title": "easyJet NEW Boarding Music 2024"}, "Safety": {"Id": "cDz5T0GFlQs", "Title": "easyJet Safety Demonstration July 2024"}},
+ {"Code": "W6", "Name": "Wizz Air", "Region": "Europe", "Music": {"Id": "hc7mIX6TeWY", "Title": "NEW WIZZ AIR BOARDING MUSIC 2025"}},
+ {"Code": "VY", "Name": "Vueling", "Region": "Europe", "Safety": {"Id": "xRiYoRbSaeo", "Title": "Vueling Safety Demo 2025 | English and Spanish | With subtitles!"}},
+ {"Code": "A3", "Name": "Aegean Airlines", "Region": "Europe", "Safety": {"Id": "_8_6jNhD2PA", "Title": "Aegean Airlines New Safety Video starring Giannis Antetokounmpo"}},
+ {"Code": "DY", "Name": "Norwegian", "Region": "Europe", "Music": {"Id": "qLfIovZYLzk", "Title": "Norwegian Air Shuttle Theme Song - Boarding Music - Northern Colours (Short Version)"}, "Safety": {"Id": "vm3IMGvHnsI", "Title": "Norwegian 737-800 safety video"}},
+ {"Code": "EW", "Name": "Eurowings", "Region": "Europe", "Safety": {"Id": "KYTKfvjWhh0", "Title": "Eurowings Safety Video - Sicherheit mit Jochen"}},
+ {"Code": "DE", "Name": "Condor", "Region": "Europe", "Safety": {"Id": "dLdCXAs7r2k", "Title": "The new Condor safety video (Airbus A320-200) | Condor"}},
+ {"Code": "UX", "Name": "Air Europa", "Region": "Europe", "Safety": {"Id": "VzxgpapiWd8", "Title": "Safety video Air Europa Boeing 787 Dreamliner"}},
+ {"Code": "BT", "Name": "airBaltic", "Region": "Europe", "Music": {"Id": "5nSy5yzBhTg", "Title": "Mārcis Auziņš - AirBaltic OnBoard music (2019)"}, "Safety": {"Id": "Jb8WJCs-w9I", "Title": "airBaltic Safety Video 2025"}},
+ {"Code": "JU", "Name": "Air Serbia", "Region": "Europe", "Music": {"Id": "4H3y9EyyCtA", "Title": "Air Serbia Boarding Music"}, "Safety": {"Id": "MVQrtp_hCQs", "Title": "Air Serbia A330 Safety Video | #BEGtoJFK"}},
+ {"Code": "TK", "Name": "Turkish Airlines", "Region": "Europe", "Music": {"Id": "vmtsXM75rcg", "Title": "Turkish Airlines BRAND NEW BOARDING MUSIC (Read description)"}, "Safety": {"Id": "VTU8hdMb8hE", "Title": "Safety Video - Turkish Airlines"}},
+ {"Code": "PC", "Name": "Pegasus Airlines", "Region": "Europe", "Safety": {"Id": "HVi4XTjVkmA", "Title": "Pegasus Airlines New Safety Video"}},
+ {"Code": "EK", "Name": "Emirates", "Region": "Middle East and Africa", "Music": {"Id": "IQrNvnIYh_0", "Title": "Emirates - Boarding Song (Full)"}, "Safety": {"Id": "MCW5kH1G_1Y", "Title": "Our New No-Nonsense Safety Video | Emirates"}},
+ {"Code": "QR", "Name": "Qatar Airways", "Region": "Middle East and Africa", "Music": {"Id": "RYcyigWLAdo", "Title": "Qatar Airways New Boarding Music 2023 New Release"}, "Safety": {"Id": "SNtlxmtH3ZA", "Title": "A safety video coming from the Hart | Qatar Airways"}},
+ {"Code": "EY", "Name": "Etihad Airways", "Region": "Middle East and Africa", "Music": {"Id": "NUzCXpxsfDw", "Title": "Etihad Airways Boarding Music - 2024"}, "Safety": {"Id": "pLZQ6a60Po0", "Title": "New Safety Video | Etihad"}},
+ {"Code": "SV", "Name": "Saudia", "Region": "Middle East and Africa", "Music": {"Id": "JRJ4YpxyEpM", "Title": "Saudia Airlines Boarding Music ( Best Quality )"}, "Safety": {"Id": "FYT0doawJZI", "Title": "Saudia A320 Safety Video"}},
+ {"Code": "GF", "Name": "Gulf Air", "Region": "Middle East and Africa", "Music": {"Id": "O-uZDvRWXSA", "Title": "Gulf Air Boarding Music"}, "Safety": {"Id": "x0_Wry0NvM8", "Title": "🌟 Gulf Air- NEW - 787 Dreamliner Safety Video - ENGLISH"}},
+ {"Code": "WY", "Name": "Oman Air", "Region": "Middle East and Africa", "Music": {"Id": "xpK1gf17t1I", "Title": "Oman Air Boarding Music [Full]"}, "Safety": {"Id": "-cWrg8Y12EI", "Title": "Oman Air Safety Video"}},
+ {"Code": "RJ", "Name": "Royal Jordanian", "Region": "Middle East and Africa", "Music": {"Id": "owUgtd1-YNE", "Title": "Royal Jordanian - Music by Haytham Kawar هيثم قعوار"}, "Safety": {"Id": "eGRx8ZGDiEI", "Title": "B787 Safety Video"}},
+ {"Code": "ME", "Name": "Middle East Airlines", "Region": "Middle East and Africa", "Music": {"Id": "9qqE6JsXLPQ", "Title": "🇱🇧 MEA Middle East Airlines Boarding Music part 🎶"}, "Safety": {"Id": "fPoZwQvFjvs", "Title": "MEA new safety video featuring our beautiful lebanon"}},
+ {"Code": "LY", "Name": "El Al", "Region": "Middle East and Africa", "Music": {"Id": "F-_9dNHARQo", "Title": "El Al Israel Airlines Boarding Music"}, "Safety": {"Id": "Jruft-1LLBs", "Title": "El Al Airlines New Safety Video"}},
+ {"Code": "FZ", "Name": "flydubai", "Region": "Middle East and Africa", "Music": {"Id": "NhSsoMvgx7w", "Title": "Fly Dubai Boarding Music"}, "Safety": {"Id": "eLm1ccPrPiM", "Title": "flydubai's safety video produced by FREEJ (English)"}},
+ {"Code": "MS", "Name": "EgyptAir", "Region": "Middle East and Africa", "Music": {"Id": "vLadBi9SHKw", "Title": "Egypt Air Boarding Music"}, "Safety": {"Id": "8LU2hb7_tag", "Title": "Egypt Air Safety Announcement HD 720p"}},
+ {"Code": "AT", "Name": "Royal Air Maroc", "Region": "Middle East and Africa", "Music": {"Id": "VnZoyJE9pRI", "Title": "Royal Air Maroc - Boarding/Landing Music"}, "Safety": {"Id": "Y92ZI0Dce64", "Title": "🔹 NEW: Safety Instructions Film | Royal Air Maroc"}},
+ {"Code": "ET", "Name": "Ethiopian Airlines", "Region": "Middle East and Africa", "Music": {"Id": "kqyaJFwu4Lg", "Title": "Ethiopian Airlines Boarding Music | 14min"}, "Safety": {"Id": "qAlOGl488EM", "Title": "*NEW* Ethiopian Airlines A350-900 Safety Video | In-Flight Safety Instructions | Full HD"}},
+ {"Code": "KQ", "Name": "Kenya Airways", "Region": "Middle East and Africa", "Music": {"Id": "rDz7G_9eROw", "Title": "Kenya Airways theme song"}, "Safety": {"Id": "oJtrB5K-bc0", "Title": "Kenya Airways Boeing 787 Dreamliner Safety Video ."}},
+ {"Code": "SA", "Name": "South African Airways", "Region": "Middle East and Africa", "Safety": {"Id": "ZI_ypvTvE_g", "Title": "South African Airways - NEW Safety Video - Airbus A340 [FULL HD]"}},
+ {"Code": "AA", "Name": "American Airlines", "Region": "Americas", "Music": {"Id": "r0gGu_g3gc8", "Title": "2026 American Airlines Boarding Music"}, "Safety": {"Id": "pj6wJiJuNds", "Title": "American Airlines Safety Video"}},
+ {"Code": "DL", "Name": "Delta Air Lines", "Region": "Americas", "Music": {"Id": "jXm2_HMwfN8", "Title": "Delta Airlines Official Boarding Music (2015)"}, "Safety": {"Id": "mnOLUnExHvw", "Title": "A Hundred Years of Safety - Delta's 2025 Centennial Safety Video"}},
+ {"Code": "UA", "Name": "United Airlines", "Region": "Americas", "Music": {"Id": "GX_7lN1lgPE", "Title": "United Airlines Boarding Music ‘Rhapsody In Blue’ by George Gershwin — United Version (Official)"}, "Safety": {"Id": "Jep3RR2yEXA", "Title": "United — Safety in Motion"}},
+ {"Code": "AS", "Name": "Alaska Airlines", "Region": "Americas", "Safety": {"Id": "VljzsSm7vww", "Title": "Alaska Airlines safety video | From Seattle to the world"}},
+ {"Code": "B6", "Name": "JetBlue", "Region": "Americas", "Music": {"Id": "wx5ahsJzPwM", "Title": "JetBlue Boarding Music 2026"}},
+ {"Code": "WN", "Name": "Southwest Airlines", "Region": "Americas", "Music": {"Id": "0tQPq2rHV2Y", "Title": "Southwest Airlines Boarding Music 2025 ✈️ | The Best Playlist for Travel Vibes"}},
+ {"Code": "HA", "Name": "Hawaiian Airlines", "Region": "Americas", "Music": {"Id": "0E4FWl0ebz4", "Title": "He Ho‘oheno No ‘E‘eka by Keali‘i Reichel & Cody Pueo Pata"}, "Safety": {"Id": "XbxFIanVIR4", "Title": "Aloha and Welcome Aboard! Hawaiian Airlines In-Flight Safety Video (2024)"}},
+ {"Code": "F9", "Name": "Frontier Airlines", "Region": "Americas"},
+ {"Code": "AC", "Name": "Air Canada", "Region": "Americas", "Music": {"Id": "_FUHfx6_z_E", "Title": "Air Canada Boarding Music"}, "Safety": {"Id": "E_7HwX-C6ws", "Title": "Air Canada: New Safety Video | Nouvelle vidéo de sécurité"}},
+ {"Code": "WS", "Name": "WestJet", "Region": "Americas", "Music": {"Id": "c3LfoNjRaS4", "Title": "WestJet’s Boarding Music"}, "Safety": {"Id": "rwLTSEGlXSo", "Title": "WestJet 787 Dreamliner Safety Video | First Flight"}},
+ {"Code": "AM", "Name": "Aeromexico", "Region": "Americas", "Safety": {"Id": "9-IQDH8_gkU", "Title": "Nuevo Video de Seguridad"}},
+ {"Code": "AV", "Name": "Avianca", "Region": "Americas", "Music": {"Id": "C0PRhB0EFBA", "Title": "Avianca Airlines Boarding Music"}, "Safety": {"Id": "puqTi08Ah_Y", "Title": "Avianca Airlines A320 Safety Video"}},
+ {"Code": "LA", "Name": "LATAM Airlines", "Region": "Americas", "Music": {"Id": "1gcOMNLYgwE", "Title": "LATAM Airlines Boarding Music"}, "Safety": {"Id": "iwOPffGBsms", "Title": "Experience South America with our safety video!"}},
+ {"Code": "CM", "Name": "Copa Airlines", "Region": "Americas", "Music": {"Id": "I-8JQBlANyY", "Title": "Copa Airlines-Boarding Music"}, "Safety": {"Id": "K4tUk3353Gg", "Title": "Video de Seguridad - #DespeguemosJuntos"}},
+ {"Code": "AR", "Name": "Aerolineas Argentinas", "Region": "Americas", "Music": {"Id": "C6OYIDPCs78", "Title": "Aerolíneas Argentinas Boarding Music Full"}, "Safety": {"Id": "uReacOuuk1U", "Title": "Video de Seguridad 2023 | Aerolíneas Argentinas | Cuerpo Técnico de la Selección Argentina de Fútbol"}},
+ {"Code": "G3", "Name": "GOL", "Region": "Americas"},
+ {"Code": "AD", "Name": "Azul", "Region": "Americas", "Safety": {"Id": "DYxj0V6D4v8", "Title": "Azul - Vídeo de Segurança"}},
+ {"Code": "SQ", "Name": "Singapore Airlines", "Region": "Asia Pacific", "Music": {"Id": "IEmqVtHI8sc", "Title": "Singapore Airlines Boarding Music"}, "Safety": {"Id": "dOpwFr5-iEw", "Title": "Welcome on board | Introducing Singapore Airlines’ New In-flight Safety Video​"}},
+ {"Code": "CX", "Name": "Cathay Pacific", "Region": "Asia Pacific", "Music": {"Id": "hEq5ldJ1Nd0", "Title": "國泰航空 登機音樂 / Cathay Pacific NEW Boarding Music"}, "Safety": {"Id": "7Iz4tSWM8RI", "Title": "CATHAY PACIFIC SAFETY VIDEO 2024 國泰航空飛行安全示範短片 2024"}},
+ {"Code": "JL", "Name": "Japan Airlines", "Region": "Asia Pacific", "Music": {"Id": "S6BxnmMY2lE", "Title": "【高音質】JAL 日本航空 搭乗音楽 -  I Will Be There With You  （JAL Japan Airlines Boarding Music）"}, "Safety": {"Id": "ynmgeVPTdc4", "Title": "【JAL】機内安全ビデオ～皆さまの安全のために～"}},
+ {"Code": "NH", "Name": "ANA All Nippon Airways", "Region": "Asia Pacific", "Music": {"Id": "kB4fm_kO1us", "Title": "ANA(All Nippon Airways) boarding music"}, "Safety": {"Id": "SAolvci7SeA", "Title": "ANA Safety Video featuring Pokémon"}},
+ {"Code": "KE", "Name": "Korean Air", "Region": "Asia Pacific", "Music": {"Id": "-KHV8gOR7XQ", "Title": "Korean Air New Boarding music - Koreanair On-board Music #koreanair"}, "Safety": {"Id": "Mjq8iNkhGYo", "Title": "📢대한항공의 새로운 기내 안전 영상을 공개합니다. // 📢 Korean Air reveals the New Safety Video."}},
+ {"Code": "OZ", "Name": "Asiana Airlines", "Region": "Asia Pacific", "Music": {"Id": "z1ChZSerkBI", "Title": "Asiana Airlines Boarding Music [Full]"}, "Safety": {"Id": "EX1_GsrPX3g", "Title": "Asiana Airlines A320 Safety Video"}},
+ {"Code": "CI", "Name": "China Airlines", "Region": "Asia Pacific", "Music": {"Id": "-NzfUjn7hIw", "Title": "China Airlines inflight boarding music"}, "Safety": {"Id": "_ai1hwse2wk", "Title": "China Airlines safety video 2020 | 1080P"}},
+ {"Code": "BR", "Name": "EVA Air", "Region": "Asia Pacific", "Music": {"Id": "X0QBvhdShhQ", "Title": "EVA Air 長榮航空 《登機音樂2019年》 2小時加長版｜EVA Airways - Boarding Music 2019 Version - 2 Hours Extension｜エバー航空"}, "Safety": {"Id": "mliQ1w2sATg", "Title": "2026 EVA Air Safety Video 《Flying with EVA AIR》"}},
+ {"Code": "CA", "Name": "Air China", "Region": "Asia Pacific", "Music": {"Id": "_M__3sXUW3I", "Title": "Air China 2026 Boarding Music “Far Beyond the Horizon”｜国航新版登机音乐《远方的远方》｜4 versions"}, "Safety": {"Id": "D0r0FbgWYRA", "Title": "Air China B737 Safety Video (2026)"}},
+ {"Code": "MU", "Name": "China Eastern", "Region": "Asia Pacific", "Music": {"Id": "bj6FYnDtC98", "Title": "中国东方航空登机音乐（2025版） China Eastern Airlines new boarding music (2025)"}, "Safety": {"Id": "wJjSedAoHwY", "Title": "China Eastern Airlines C919 Safety Video (English)"}},
+ {"Code": "CZ", "Name": "China Southern", "Region": "Asia Pacific", "Music": {"Id": "FDVHHG2kApg", "Title": "China Southern Airlines Boarding & Deboarding Music 中国南方航空登机音乐&降落音乐"}, "Safety": {"Id": "2XbX9C0aocI", "Title": "China Southern Airlines New Safety Video"}},
+ {"Code": "HU", "Name": "Hainan Airlines", "Region": "Asia Pacific", "Music": {"Id": "rv_l6I_W320", "Title": "Hainan Airlines Boarding Music | TOP NEW 2017"}, "Safety": {"Id": "GwUD0awD06E", "Title": "Hainan Airlines Safety Video (2024)"}},
+ {"Code": "TG", "Name": "Thai Airways", "Region": "Asia Pacific", "Music": {"Id": "G7Ph89n0k7o", "Title": "Thai Airways Boarding Music 2025 (Beautiful!)"}, "Safety": {"Id": "g30_uPuzQT8", "Title": "THAI Safety Onboard"}},
+ {"Code": "VN", "Name": "Vietnam Airlines", "Region": "Asia Pacific", "Music": {"Id": "x467lqEPXXM", "Title": "【作業音】Vietnam Airlines Boarding music/ベトナム航空 搭乗音楽"}, "Safety": {"Id": "gfrPKZZwjvg", "Title": "VIETNAM AIRLINES’ 2022 IN-FLIGHT SAFETY VIDEO"}},
+ {"Code": "VJ", "Name": "VietJet Air", "Region": "Asia Pacific"},
+ {"Code": "MH", "Name": "Malaysia Airlines", "Region": "Asia Pacific", "Music": {"Id": "z6R16mpmc5w", "Title": "Malaysia Airlines Boarding Music 2020/21"}, "Safety": {"Id": "dInGZBJ97zY", "Title": "Where Culture Takes Flight | Malaysia Airlines In-flight Safety Video 2025"}},
+ {"Code": "AK", "Name": "AirAsia", "Region": "Asia Pacific", "Safety": {"Id": "u1bOyCYrclY", "Title": "AirAsia Safety Demonstration"}},
+ {"Code": "GA", "Name": "Garuda Indonesia", "Region": "Asia Pacific", "Music": {"Id": "ZEImRoOTkEc", "Title": "Garuda Indonesia Boarding Song (Gamelan Ver.)"}, "Safety": {"Id": "YBpqpHL8JvI", "Title": "Garuda Indonesia Safety Video B777-300ER 2019"}},
+ {"Code": "PR", "Name": "Philippine Airlines", "Region": "Asia Pacific", "Music": {"Id": "qXhksJ37GcM", "Title": "Philippines Airline Boarding Music"}, "Safety": {"Id": "Qxvm8h91PRU", "Title": "Philippine Airlines’ Heart of the Nation Inflight Safety Video"}},
+ {"Code": "5J", "Name": "Cebu Pacific", "Region": "Asia Pacific", "Music": {"Id": "IIXB84nGj60", "Title": "Cebu Pacific Boarding Song (Cold Heart - Dua Lipa, Elthon John)"}, "Safety": {"Id": "5u49QgFwVEQ", "Title": "The Cebu Pacific Safety Dance - MTV version"}},
+ {"Code": "AI", "Name": "Air India", "Region": "Asia Pacific", "Music": {"Id": "-XJq4AsEXmQ", "Title": "Air India Boarding Music Video (Official)"}, "Safety": {"Id": "al51WZcN2_U", "Title": "Safety Mudras - Air India's Inflight Safety Video"}},
+ {"Code": "6E", "Name": "IndiGo", "Region": "Asia Pacific", "Music": {"Id": "HMcMfOsAvoo", "Title": "All I Want is Touchdown (IndiGo's Official Soundtrack) - Extended"}},
+ {"Code": "UL", "Name": "SriLankan Airlines", "Region": "Asia Pacific", "Music": {"Id": "d2AElCjnIgQ", "Title": "Sri Lankan Airlines Boarding Music"}, "Safety": {"Id": "ljdRPJCVQ3M", "Title": "SriLankan Airlines | Onboard Safety Video 2024"}},
+ {"Code": "PK", "Name": "Pakistan International Airlines", "Region": "Asia Pacific", "Music": {"Id": "WOqaiQftDpg", "Title": "Pakistan International Airlines (PIA) Boarding Music"}, "Safety": {"Id": "8Vq3Tv6KObE", "Title": "Pakistan International Airlines [ PIA ] Safety Announcement."}},
+ {"Code": "QF", "Name": "Qantas", "Region": "Asia Pacific", "Music": {"Id": "8gh2cTUd8II", "Title": "Qantas Boarding Music"}, "Safety": {"Id": "4q4cdjAIOT0", "Title": "Qantas Safety Video - 2026"}},
+ {"Code": "VA", "Name": "Virgin Australia", "Region": "Asia Pacific", "Safety": {"Id": "Jx4nHnCJl1U", "Title": "Virgin Australia Updated A330 safety video"}},
+ {"Code": "JQ", "Name": "Jetstar", "Region": "Asia Pacific", "Music": {"Id": "XlzpNygARHw", "Title": "Jetstar BOARDING MUSIC (2024)"}, "Safety": {"Id": "p27wA-PFPpE", "Title": "Jetstar Boeing 787-8 Safety Video (Most of it)"}},
+ {"Code": "NZ", "Name": "Air New Zealand", "Region": "Asia Pacific", "Music": {"Id": "8CJIXLvYWcM", "Title": "Air New Zealand - Fight Song"}, "Safety": {"Id": "EYdpnmeUuqQ", "Title": "No One Loves Sharing New Zealand More Than Air New Zealand | Safety Video"}},
+ {"Code": "FJ", "Name": "Fiji Airways", "Region": "Asia Pacific", "Safety": {"Id": "yUgsnp-UJzA", "Title": "Fiji Airways Eco-Focused In-Flight Safety Video"}},
+ {"Code": "RX", "Name": "Riyadh Air", "Region": "Middle East and Africa", "Music": {"Id": "zHJxB1PAAcA", "Title": "Riyadh Air Official Boarding Music"}, "Safety": {"Id": "Ku54pwFa7L8", "Title": "Official Riyadh Air Safety Video"}},
+ {"Code": "JX", "Name": "Starlux", "Region": "Asia Pacific", "Music": {"Id": "GzWcKWl2vxs", "Title": "Peter White • Flying High • Boarding Music Video • StarLux Airlines 星宇航空 | TAIWAN"}, "Safety": {"Id": "ZDP2Nj6wHxE", "Title": "星宇航空機上安全影片 － STARWONDERERS 星探者 | Safety Film｜STARLUX Airlines"}}
 ]
