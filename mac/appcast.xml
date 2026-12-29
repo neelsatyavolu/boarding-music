@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Boarding Music</title>
+        <item>
+            <title>2.0.0</title>
+            <pubDate>Mon, 28 Dec 2026 18:28:53 -0800</pubDate>
+            <link>https://github.com/neelsatyavolu/boarding-music</link>
+            <sparkle:version>2.0.0</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- First Mac version: 92 airlines, music and safety video packs, YouTube search, fade out and full screen video.
+- Updates install by themselves.
+]]></description>
+            <enclosure url="https://github.com/neelsatyavolu/boarding-music/releases/download/v2.0.0/BoardingMusic-Mac.dmg" length="4609826" type="application/octet-stream" sparkle:edSignature="AIeEhEPZ+R/4J11/bsFntFH5gcfSW4oo3/2aQ8CDn58aRVqDwVUhAICh8sF42BYRfaqRvqLwFcFg2Zz+pCP6Bg=="/>
+        </item>
+    </channel>
+</rss>
