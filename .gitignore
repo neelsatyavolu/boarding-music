@@ -3,3 +3,5 @@ shots/
 release/
 *.txt
 .DS_Store
+maintainer.local
+.build/

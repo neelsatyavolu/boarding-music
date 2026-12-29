@@ -1,0 +1,2 @@
+- First Mac version: 92 airlines, music and safety video packs, YouTube search, fade out and full screen video.
+- Updates install by themselves.
